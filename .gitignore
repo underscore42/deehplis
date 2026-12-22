@@ -1,0 +1,11 @@
+*.abs
+*.lst
+*.map
+*.ngc
+*.ngp
+*.rel
+__pycache__/
+build/
+lib/
+lib/system.lib
+tools/sim/out/
